@@ -1,0 +1,14 @@
+.env
+.venv/
+venv/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+vector_db/
+chroma.sqlite3
+
+local_test_data/
+test_*.py

@@ -1,0 +1,16 @@
+gradio
+jupyterlab
+ipykernel
+langchain>=1.0
+langchain-core
+langchain-openai>=0.3.0
+langchain-community
+langchain-text-splitters
+langchain-tavily
+langchain-chroma
+langgraph
+chromadb
+python-dotenv
+pydantic
+tavily-python
+beautifulsoup4
